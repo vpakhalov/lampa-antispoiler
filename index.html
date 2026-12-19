@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lampa AntiSpoiler</title>
+<style>
+body{margin:0;background:#131519;color:#f7f8fb;font:18px/1.55 system-ui,sans-serif}
+main{width:88%;max-width:38rem;margin:10vh auto}
+h1{font-size:clamp(2rem,7vw,3rem);line-height:1.1;letter-spacing:-.04em}
+p{color:#c3c6ce}a{color:#96e6cc;overflow-wrap:anywhere}
+figure{margin:2em 0;display:flex;align-items:center;background:#1d2026;border-radius:12px;overflow:hidden}
+strong{background:#292c32;padding:1em;font-size:2rem}
+figcaption{padding:1em;flex:1}
+small{display:block;color:#bec4cf}
+hr{margin:.8em 0 0;height:4px;border:none;background:linear-gradient(to right,#96e6cc 37%,#424650 37%)}
+</style>
+<main>
+<h1>Lampa AntiSpoiler</h1>
+<p>Скрывает кадры в списке серий. Номер, название, рейтинг и прогресс просмотра остаются видны.</p>
+<figure aria-label="Пример серии"><strong>07</strong><figcaption>Седьмая серия<small>★ 8,1 &nbsp; · &nbsp; 42 мин</small><hr></figcaption></figure>
+<h2>Установка</h2>
+<p>Скопируйте адрес ссылки в Lampa → Настройки → Расширения → Добавить плагин. Перезапустите приложение.</p>
+<a href="antispoiler.js" id="url">antispoiler.js</a>
+<p>Защита включена по умолчанию. Переключатель находится в разделе «Настройки → Интерфейс → Антиспойлер».</p>
+<a href="https://github.com/vpakhalov/lampa-antispoiler#readme">Проверка на проекторе и ограничения</a>
+</main>
+<script>var link = document.getElementById('url'); link.textContent = link.href;</script>
+</html>
