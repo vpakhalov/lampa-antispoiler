@@ -15,6 +15,15 @@
         '.online-prestige__img > .online-prestige__viewed,' +
         '.season-episode__img > .season-episode__viewed {' +
             'z-index:1;' +
+        '}' +
+        // Lampa keeps the episode details beside the image in compact cards.
+        '.full-episode__img > img {' +
+            'visibility:hidden !important;' +
+        '}' +
+        '.full-episode--small:not(.full-episode--next) > .full-episode__body,' +
+        '.card-episode .full-episode__body {' +
+            'display:-webkit-flex;display:flex;' +
+            'background:#292c32 !important;color:#fff !important;' +
         '}';
 
     var style = document.createElement('style');
